@@ -2,7 +2,7 @@
 
 A **Google Chrome Extension (Manifest V3)** that adds a **freely draggable conversation scrollbar**, **hover previews**, **one-click offline HTML export**, and **working offline interactive widgets** for **ChatGPT, Gemini, Claude, and Grok**.
 
-一款适用于 **ChatGPT / Gemini / Claude / Grok** 的 **Google Chrome 扩展程序（Manifest V3）**：支持全屏自由拖动对话导航条、悬停预览与点击跳转、**一键离线导出单文件 HTML**，并且**导出后的离线小工具依然可以直接使用**。
+一款适用于 **ChatGPT / Gemini / Claude ** 的 **Google Chrome 扩展程序（Manifest V3）**：支持全屏自由拖动对话导航条、悬停预览与点击跳转、**一键离线导出单文件 HTML**，并且**导出后的离线小工具依然可以直接使用**。
 
 ---
 
