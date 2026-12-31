@@ -1,0 +1,11 @@
+1.5.0
+PASS: Chrome 159, simulated conversation API and rendered calculator, slider, chart and quiz in one answer. Four independent HTML downloads and offline interactions.
+PASS: Dynamic insertion, duplicate control signatures, unavailable model warning, selected state, separate save after changes and extraction from a new full archive.
+PASS: No fixture user text, unrelated answer, session or other calculator formula found in respective single-widget files.
+PASS: Offline PNG from standalone chart, checkbox/radio progress, ratio slider and reverse conversion.
+PASS: Manifest V3 references, JS syntax, package integrity.
+PASS: Chrome 159 headless offline test using previously exported ChatGPT DOM, chart JSON and two original calculator templates.
+PASS: Saved values, two conversion directions, slider drag, dependent results, table and chart views, CSV and PNG files, result and code downloads.
+PASS: Synthetic quiz with single selection, checkbox, progress and reset. Clipboard payloads tested via a stub, without modifying the user's clipboard.
+PASS: Page fixture with mocked conversation response, actual export button listener, offline reopen and recalculation.
+Not tested: installation in the user's Chrome profile, authenticated live ChatGPT export, arbitrary or server-dependent widgets.
